@@ -1,12 +1,28 @@
 # SnipCue
 
-SnipCue 是一款 macOS 菜单栏截图工具。可截取全屏、窗口、区域与滚动内容，并在截图后标注、提取文字、翻译、复制或保存。
+**For you. And your agents.**
 
-- [官网与下载](https://indenscale.github.io/SnipCue/)
-- [两分钟上手指南](https://indenscale.github.io/SnipCue/guide.html)
-- [v0.1.2 发布页](https://github.com/IndenScale/SnipCue/releases/tag/v0.1.2)
-- [DMG 安装包](https://github.com/IndenScale/SnipCue/releases/download/v0.1.2/SnipCue-0.1.2-macos-arm64.dmg)
+为你，也为你的 Agent。
 
-支持 macOS 15 或更新版本的 Apple 芯片 Mac。当前公开包为本地签名版本，尚未经过 Apple 公证；首次打开请参照[使用指南](https://indenscale.github.io/SnipCue/guide.html#install)。
+SnipCue 是一款 Mac 菜单栏截图和录屏工具。把灵感贴在画布旁，录下说不清的交互细节，也可以让 Agent 操作指定的应用，录一段 Demo。
 
-本仓库用于发布官网和安装包。安装包作为 GitHub Release 附件提供。
+[下载 0.7.0 公开预览版](https://github.com/IndenScale/SnipCue/releases/download/v0.7.0/SnipCue-0.7.0-macos-arm64.dmg) · [发布说明](https://github.com/IndenScale/SnipCue/releases/tag/v0.7.0) · [官网](https://indenscale.github.io/SnipCue/) · [使用指南](https://indenscale.github.io/SnipCue/guide.html)
+
+适用于 **Apple 芯片 Mac，macOS 15 或更新版本**。安装包沿用 SnipCue 本地签名，尚未经过 Apple 公证。安装步骤与 SHA-256 见[版本说明](RELEASE_NOTES.md)。
+
+## 从一个选区开始
+
+按 **⇧⌘5** 拖动框选、点选窗口，或按 **⌘A** 选择当前屏幕。
+
+| 按键 | 操作 |
+| --- | --- |
+| **P** | 把带标注和马赛克的选区贴在屏幕上。拖动移位，滚轮缩放，双击关闭。贴图保留原剪贴板内容。 |
+| **O** | 用本机 Vision 提取文字，识别成功后复制到剪贴板。OCR 读取原图，请单独检查敏感文字。 |
+| **L** | 上下或左右滚动截长图，按 ⌘E 继续标注。 |
+| **R** | 录下选区里的操作。结束后预览、复制视频文件或另存为 MP4。 |
+
+## 让 Agent 接手
+
+- 把录屏粘贴给能读视频的 Agent，附一句你发现的问题。
+- 在 SnipCue 的录制预览中，点「分析录制」才会把录制材料交给所选服务。操作时间线需另行勾选。服务可能使用云端模型并保留会话。
+- [通过 MCP 接入](https://indenscale.github.io/SnipCue/guide.html#agent)后，按应用授权窗口采集与操作。授权后，Agent 可以操作受支持的原生控件，并录制无声演示。安装 SnipCue 不会自动配置 Agent。

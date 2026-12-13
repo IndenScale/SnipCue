@@ -5,7 +5,7 @@ if (showcase) {
   const dots = [...showcase.querySelectorAll('[data-slide]')];
   const caption = showcase.querySelector('.showcase-caption');
   const nav = showcase.querySelector('.showcase-nav');
-  const labels = ['框选并标注', '滚动截取长页面', '提取文字与翻译'];
+  const labels = ['框选并标注', '滚动截取长页面', '本机提取文字', '录下操作与讲解'];
   let current = 0;
 
   const show = (index) => {

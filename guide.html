@@ -4,26 +4,40 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f8fd">
-  <meta name="description" content="SnipCue 使用指南：安装与授权、三种截图方式、滚动截屏、标注、文字提取、翻译及保存。">
+  <meta name="description" content="SnipCue 使用指南：框选、批注、滚动截图、文字提取、区域录制与分析。">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <title>使用指南 — SnipCue</title>
 </head>
 <body class="guide-page">
   <a class="skip-link" href="#main">跳到主要内容</a>
-  <header class="site-header"><div class="shell nav-inner"><a class="brand" href="./" aria-label="SnipCue 首页"><img src="assets/icon.png" alt="" width="37" height="37"><span>SnipCue</span></a><nav aria-label="主导航"><a class="current" href="guide.html" aria-current="page">使用指南</a><a href="https://github.com/IndenScale/SnipCue/releases/tag/v0.1.2">版本说明</a><a class="nav-download" href="https://github.com/IndenScale/SnipCue/releases/download/v0.1.2/SnipCue-0.1.2-macos-arm64.dmg">下载 Mac 版</a></nav></div></header>
+  <header class="site-header"><div class="shell nav-inner"><a class="brand" href="./" aria-label="SnipCue 首页"><img src="assets/icon.png" alt="" width="37" height="37"><span>SnipCue</span></a><nav aria-label="主导航"><a class="current" href="guide.html" aria-current="page">使用指南</a><a href="https://github.com/IndenScale/SnipCue/releases/tag/v0.7.0">版本说明</a><a class="nav-download" href="https://github.com/IndenScale/SnipCue/releases/download/v0.7.0/SnipCue-0.7.0-macos-arm64.dmg">下载 0.7.0</a></nav></div></header>
   <main id="main" class="shell guide-main">
-    <div class="guide-heading"><a class="back-link" href="./">← 返回首页</a><h1>两分钟上手<br>SnipCue。</h1><p>按下面的顺序操作，完成第一张截图；遇到问题可直接跳到对应步骤。</p></div>
+    <div class="guide-heading"><a class="back-link" href="./">← 返回首页</a><h1>两分钟上手<br>SnipCue。</h1><p>0.7.0 公开预览版 · For you. And your agents.</p></div>
     <div class="guide-layout">
-      <aside class="guide-toc" aria-label="本页目录"><p>本页内容</p><a href="#install">下载与安装</a><a href="#permissions">准备权限</a><a href="#capture">开始截图</a><a href="#scroll">滚动截屏</a><a href="#finish">编辑与保存</a><a href="#questions">常见问题</a></aside>
+      <aside class="guide-toc" aria-label="本页目录"><p>本页内容</p><a href="#install">下载与安装</a><a href="#permissions">准备权限</a><a href="#capture">开始截图</a><a href="#pin">贴图</a><a href="#scroll">滚动截屏</a><a href="#finish">批注与提取</a><a href="#record">区域录制</a><a href="#analysis">录制分析</a><a href="#agent">Agent 接入</a><a href="#questions">常见问题</a></aside>
       <div class="guide-content">
-        <section id="install" class="guide-section"><h2>下载与安装</h2><ol><li>下载 <a href="https://github.com/IndenScale/SnipCue/releases/download/v0.1.2/SnipCue-0.1.2-macos-arm64.dmg">SnipCue DMG 安装包</a>并打开镜像。</li><li>将 <strong>SnipCue.app</strong> 拖到镜像中的“应用程序”，等待复制完成后弹出镜像，再从“应用程序”打开。它会驻留在屏幕顶部的菜单栏。</li><li>按首次启动指引完成权限设置。</li></ol><div class="guide-callout"><strong>首次打开被 macOS 拦截？</strong><p>当前版本尚未经过 Apple 公证。尝试打开后，前往“系统设置 → 隐私与安全性”，找到 SnipCue 的提示，选择“仍要打开”，再确认打开。仅从本页链接到的 GitHub 发布页下载。操作细节见 <a href="https://support.apple.com/zh-cn/102445">Apple 官方说明</a>。</p></div><p class="guide-subnote">适用设备：Apple 芯片 Mac，macOS 15 或更新版本。目前没有 Intel 版。</p></section>
+        <section id="install" class="guide-section"><h2>下载与安装</h2><p>适用于 <a href="https://github.com/IndenScale/SnipCue/releases/tag/v0.7.0">0.7.0 公开预览版</a>。已安装可直接前往<a href="#permissions">准备权限</a>。</p><ol><li>下载 <a href="https://github.com/IndenScale/SnipCue/releases/download/v0.7.0/SnipCue-0.7.0-macos-arm64.dmg">SnipCue DMG 安装包</a>并打开镜像。</li><li>将 <strong>SnipCue.app</strong> 拖到镜像中的“应用程序”，等待复制完成后弹出镜像，再从“应用程序”打开。它会驻留在屏幕顶部的菜单栏。</li><li>按首次启动指引完成权限设置。</li></ol><div class="guide-callout"><strong>首次打开被 macOS 拦截？</strong><p>本版沿用 SnipCue 本地签名，尚未经过 Apple 公证。尝试打开后，前往“系统设置 → 隐私与安全性”，找到 SnipCue 的提示，选择“仍要打开”，再确认打开。仅从本页链接到的 GitHub 发布页下载。操作细节见 <a href="https://support.apple.com/zh-cn/102445">Apple 官方说明</a>。</p></div><p class="guide-subnote">适用设备：Apple 芯片 Mac，macOS 15 或更新版本。目前没有 Intel 版。</p></section>
         <section id="permissions" class="guide-section"><h2>准备权限</h2><p>首次启动会出现三步指引。按提示开启：</p><div class="permission-row"><strong>屏幕录制</strong><span>允许 SnipCue 读取准备截取的屏幕内容。</span></div><div class="permission-row"><strong>辅助功能</strong><span>允许 SnipCue 接管截图快捷键，避免系统截图工具同时启动。</span></div><p>回到应用后，授权状态会自动更新。若系统要求重新打开应用，按系统提示操作。暂未授予辅助功能权限时，仍可通过菜单栏启动截图。</p></section>
-        <section id="capture" class="guide-section"><h2>开始截图</h2><p>点击菜单栏中的 SnipCue 图标，或使用默认快捷键：</p><div class="shortcut-list"><div><span>全屏截图</span><kbd>⇧⌘3</kbd></div><div><span>窗口截图</span><kbd>⇧⌘4</kbd></div><div><span>选取截图</span><kbd>⇧⌘5</kbd></div></div><p>选取截图时，<strong>拖动</strong>可以框选区域；<strong>点按高亮窗口</strong>可以选取整个窗口。选好后仍可移动或调整选框。快捷键可在“设置”中分别修改。</p></section>
-        <section id="scroll" class="guide-section"><h2>滚动截屏</h2><ol><li>用选取截图框住要保留的区域。</li><li>点击工具栏上的“滚动截屏”，然后在原应用中向上或向下滚动。</li><li>观察长图预览。内容收集完成后，点击“完成”；若想继续标注，先点击“编辑”。</li></ol><p>滚动截屏会保持你最初选框的宽度和位置。页面内容无法可靠定位时，SnipCue 会提示你，不会猜测并拼接未知内容。复杂页面可能无法得到完整长图。</p></section>
-        <section id="finish" class="guide-section"><h2>编辑与保存</h2><p>选好画面后，工具栏可添加画笔、文字、马赛克，也可使用“文字提取”或“翻译”。文字提取在本机完成；翻译使用 macOS 的语言包，首次下载语言包需要联网。</p><div class="shortcut-list"><div><span>完成截图</span><kbd>⌘Return</kbd></div><div><span>另存为</span><kbd>⌘S</kbd></div><div><span>退出当前工具／取消</span><kbd>Esc</kbd></div></div><p>编辑时第一次按 <kbd>Esc</kbd> 退出当前工具，再按一次取消截图。默认完成方式为复制并保存 PNG。图片保存在 <code>~/Pictures/ScreenShots/SnipCue/YYYY-MM-DD/</code>；可在设置中修改位置、格式和完成方式。</p></section>
-        <section id="questions" class="guide-section"><h2>常见问题</h2><details><summary>截图快捷键和 macOS 原生截图同时出现？</summary><p>检查 SnipCue 的辅助功能权限是否已启用。授权后回到应用，状态会自动更新；必要时按系统提示重新打开应用。</p></details><details><summary>找不到刚保存的图片？</summary><p>在 SnipCue 设置中打开今日文件夹。默认会按本地日期放进 <code>~/Pictures/ScreenShots/SnipCue/</code> 的子文件夹。也请检查设置中的“完成后”动作是否包含保存。</p></details><details><summary>为什么滚动截屏没有继续增长？</summary><p>可能已回到捕获过的区域，或当前画面缺少可靠的位置线索。请留意屏幕提示，并尝试在内容稳定后继续滚动。</p></details><details><summary>文字提取和翻译需要联网吗？</summary><p>文字提取在本机完成。翻译可使用已下载的 macOS 语言包；首次下载新的语言包需要联网。</p></details></section>
-        <div class="guide-end"><h2>准备好截第一张图？</h2><a class="button button-primary" href="https://github.com/IndenScale/SnipCue/releases/download/v0.1.2/SnipCue-0.1.2-macos-arm64.dmg">下载 SnipCue <span aria-hidden="true">↓</span></a></div>
+        <section id="capture" class="guide-section"><h2>开始截图</h2><p>按 <kbd>⇧⌘5</kbd>，或在菜单栏选择“截图”。拖动框选，点按高亮窗口即可选中整个窗口。按 <kbd>⌘A</kbd> 选取当前屏幕。拖动边缘可调整选框。</p><p>在“设置 → 通用”更改或关闭全局快捷键。打开“关于与帮助”，可以切换四个图文示例。SnipCue 默认不接管 ⇧⌘3 和 ⇧⌘4。</p></section>
+        <section id="pin" class="guide-section"><h2>贴图</h2><p>在选区中按 <kbd>P</kbd> 或点图钉，可以把标注和打码后的图片置顶。正在输入文字时，先按 <kbd>Esc</kbd> 结束编辑。贴图不会自动保存，也不会覆盖剪贴板。</p><p>可同时贴多张。拖动贴图、滚轮缩放，右键可复制或还原大小。双击关闭，或点选贴图后按 <kbd>Esc</kbd>。退出后贴图不会保留。</p></section>
+        <section id="scroll" class="guide-section"><h2>滚动截屏</h2><ol><li>按 <kbd>⇧⌘5</kbd>，框住要保留的区域。</li><li>按 <kbd>L</kbd>，然后在原应用中上下或左右滚动。第一次可靠的位移决定本次滚动方向。</li><li>观察长图预览。按 <kbd>⌘Return</kbd> 完成，或按 <kbd>⌘E</kbd> 进入长图编辑，继续批注或按 <kbd>O</kbd> 提取文字。</li></ol><p>滚动截屏会保持你最初选框的宽度和位置。页面内容无法可靠定位时，SnipCue 会提示你，不会猜测并拼接未知内容。复杂页面可能无法得到完整长图。</p></section>
+        <section id="finish" class="guide-section"><h2>批注与提取文字</h2><p>用矩形、椭圆、箭头、画笔、文字和马赛克标注图片。按 <kbd>O</kbd> 在本机识别选区原图，识别成功后文本自动复制，编辑结果也同步到剪贴板。识别读取批注前的原始像素，不能把马赛克当作文字脱敏。</p><div class="shortcut-list"><div><span>完成截图</span><kbd>⌘Return</kbd></div><div><span>另存为</span><kbd>⌘S</kbd></div><div><span>退出当前工具／取消</span><kbd>Esc</kbd></div></div><p>编辑时第一次按 <kbd>Esc</kbd> 退出当前工具，再按一次取消截图。默认完成方式为复制并保存 PNG。图片保存在 <code>~/Pictures/ScreenShots/SnipCue/YYYY-MM-DD/</code>；可在设置中修改位置、格式和完成方式。</p></section>
+        <section id="record" class="guide-section"><h2>区域录制</h2>
+          <ol><li>框选后按 <kbd>R</kbd>。确认范围和声音来源，点“开始录制”。录制的是实时画面，截图批注不会叠在视频上。</li>
+          <li>按需选择麦克风、系统声音、指针、点击提示和操作事件。麦克风首次开启时需授权。系统声音可能包含选区外的应用。</li>
+          <li>操作原应用。可以暂停、继续，点“结束录制”预览。另存为 MP4，或点“复制文件”保存到今日文件夹并复制。未保存的视频在丢弃后删除。</li></ol>
+          <p>启用事件后只记录选区内的点击、拖动、滚动时间与坐标，不记录键盘输入。预览时点时间即可跳转。</p>
+          <details><summary>如何录制 SnipCue 自己的窗口？</summary><p>在「设置 → 截图与输出」中开启「允许截取和录制 SnipCue 窗口」。先打开要展示的设置或新手引导，再按 <kbd>⇧⌘5</kbd> 选取窗口，按 <kbd>R</kbd> 开始准备录制。控制栏不会出现在视频中。</p></details></section>
+        <section id="analysis" class="guide-section"><h2>录制分析</h2>
+          <p>在录制预览中补充想要分析的问题，按需勾选操作时间线，点「分析录制」。点预览中的齿轮可直接进入设置。</p>
+          <div class="guide-callout"><strong>发送前请确认内容</strong><p>只有点按「分析录制」才会提交录制材料。所选服务可能使用云端模型并保留会话。请核对画面、文字、声音和补充说明。</p></div>
+          <p>打开「设置 → 录制分析」。选择已安装的工具、输入方式和模型。Antigravity CLI 接收完整 MP4 和音轨。Codex CLI 和 Claude Code CLI 接收抽样画面或本机识别的屏幕文字，不会收到原视频或音轨。抽样可能遗漏短暂变化，也可以关闭分析。</p>
+          <p>启用分析后，SnipCue 会在启动时预取模型列表，缓存 6 小时。打开设置时会先展示本机列表。切换账号后可点刷新按钮立即更新。查询模型不会发送录制。</p>
+          <p>结果中的时间可点按回看，也可以复制整份分析。如连接或媒体读取失败，可保存原视频，稍后重试。</p></section>
+        <section id="agent" class="guide-section"><h2>让 Agent 使用 SnipCue</h2><p>在支持 MCP 的客户端中，使用应用内的可执行文件 <code>/Applications/SnipCue.app/Contents/MacOS/SnipCue</code>，第一个参数为 <code>mcp</code>。默认支持查询状态、本地图片 OCR 和打开截图编辑器。</p><p>仅给可信客户端授权。追加 <code>--allow-app</code> 和目标应用的 Bundle ID，可截取该应用的窗口并录制无声 MP4。若需要 Agent 操作界面，可改用 <code>--allow-control</code> 和该应用的 Bundle ID，另需辅助功能权限。支持程度取决于目标窗口提供的原生控件。安装应用不会自动配置 Agent。</p></section>
+        <section id="questions" class="guide-section"><h2>常见问题</h2><details><summary>截图快捷键和 macOS 原生截图同时出现？</summary><p>检查 SnipCue 的辅助功能权限是否已启用。授权后回到应用，状态会自动更新；必要时按系统提示重新打开应用。</p></details><details><summary>找不到刚保存的图片？</summary><p>在 SnipCue 设置中打开今日文件夹。默认会按本地日期放进 <code>~/Pictures/ScreenShots/SnipCue/</code> 的子文件夹。也请检查设置中的“完成后”动作是否包含保存。</p></details><details><summary>为什么滚动截屏没有继续增长？</summary><p>可能已回到捕获过的区域，或当前画面缺少可靠的位置线索。请留意屏幕提示，并尝试在内容稳定后继续滚动。</p></details><details><summary>哪些功能需要联网？</summary><p>截图、长图拼接、系统文字识别与本地录制无需配置模型。查询模型列表或分析录制时，所选服务可能需要登录和联网。</p></details></section>
+        <div class="guide-end"><h2>开始使用</h2><a class="button button-primary" href="https://github.com/IndenScale/SnipCue/releases/download/v0.7.0/SnipCue-0.7.0-macos-arm64.dmg">下载 SnipCue 0.7.0 <span aria-hidden="true">↓</span></a></div>
       </div>
     </div>
   </main>
