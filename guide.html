@@ -11,17 +11,26 @@
 </head>
 <body class="guide-page">
   <a class="skip-link" href="#main">跳到主要内容</a>
-  <header class="site-header"><div class="shell nav-inner"><a class="brand" href="./" aria-label="SnipCue 首页"><img src="assets/icon.png" alt="" width="37" height="37"><span>SnipCue</span></a><nav aria-label="主导航"><a class="current" href="guide.html" aria-current="page">使用指南</a><a href="https://github.com/IndenScale/SnipCue/releases/tag/v0.7.0">版本说明</a><a class="nav-download" href="https://github.com/IndenScale/SnipCue/releases/download/v0.7.0/SnipCue-0.7.0-macos-arm64.dmg">下载 0.7.0</a></nav></div></header>
+  <header class="site-header"><div class="shell nav-inner"><a class="brand" href="./" aria-label="SnipCue 首页"><img src="assets/icon.png" alt="" width="37" height="37"><span>SnipCue</span></a><nav aria-label="主导航"><a class="current" href="guide.html" aria-current="page">使用指南</a><a href="https://github.com/IndenScale/SnipCue/releases/tag/v0.9.0">版本说明</a><a class="nav-download" href="https://github.com/IndenScale/SnipCue/releases/download/v0.9.0/SnipCue-0.9.0-macos-arm64.dmg">下载 0.9.0</a></nav></div></header>
   <main id="main" class="shell guide-main">
-    <div class="guide-heading"><a class="back-link" href="./">← 返回首页</a><h1>两分钟上手<br>SnipCue。</h1><p>0.7.0 公开预览版 · For you. And your agents.</p></div>
+    <div class="guide-heading"><a class="back-link" href="./">← 返回首页</a><h1>两分钟上手<br>SnipCue。</h1><p>0.9.0 公开预览版 · For you. And your agents.</p></div>
     <div class="guide-layout">
       <aside class="guide-toc" aria-label="本页目录"><p>本页内容</p><a href="#install">下载与安装</a><a href="#permissions">准备权限</a><a href="#capture">开始截图</a><a href="#pin">贴图</a><a href="#scroll">滚动截屏</a><a href="#finish">批注与提取</a><a href="#record">区域录制</a><a href="#analysis">录制分析</a><a href="#agent">Agent 接入</a><a href="#questions">常见问题</a></aside>
       <div class="guide-content">
-        <section id="install" class="guide-section"><h2>下载与安装</h2><p>适用于 <a href="https://github.com/IndenScale/SnipCue/releases/tag/v0.7.0">0.7.0 公开预览版</a>。已安装可直接前往<a href="#permissions">准备权限</a>。</p><ol><li>下载 <a href="https://github.com/IndenScale/SnipCue/releases/download/v0.7.0/SnipCue-0.7.0-macos-arm64.dmg">SnipCue DMG 安装包</a>并打开镜像。</li><li>将 <strong>SnipCue.app</strong> 拖到镜像中的“应用程序”，等待复制完成后弹出镜像，再从“应用程序”打开。它会驻留在屏幕顶部的菜单栏。</li><li>按首次启动指引完成权限设置。</li></ol><div class="guide-callout"><strong>首次打开被 macOS 拦截？</strong><p>本版沿用 SnipCue 本地签名，尚未经过 Apple 公证。尝试打开后，前往“系统设置 → 隐私与安全性”，找到 SnipCue 的提示，选择“仍要打开”，再确认打开。仅从本页链接到的 GitHub 发布页下载。操作细节见 <a href="https://support.apple.com/zh-cn/102445">Apple 官方说明</a>。</p></div><p class="guide-subnote">适用设备：Apple 芯片 Mac，macOS 15 或更新版本。目前没有 Intel 版。</p></section>
-        <section id="permissions" class="guide-section"><h2>准备权限</h2><p>首次启动会出现三步指引。按提示开启：</p><div class="permission-row"><strong>屏幕录制</strong><span>允许 SnipCue 读取准备截取的屏幕内容。</span></div><div class="permission-row"><strong>辅助功能</strong><span>允许 SnipCue 接管截图快捷键，避免系统截图工具同时启动。</span></div><p>回到应用后，授权状态会自动更新。若系统要求重新打开应用，按系统提示操作。暂未授予辅助功能权限时，仍可通过菜单栏启动截图。</p></section>
+        <section id="install" class="guide-section"><h2>下载与安装</h2><p>适用于 <a href="https://github.com/IndenScale/SnipCue/releases/tag/v0.9.0">0.9.0 公开预览版</a>。已安装可直接前往<a href="#permissions">准备权限</a>。</p><ol><li>下载 <a href="https://github.com/IndenScale/SnipCue/releases/download/v0.9.0/SnipCue-0.9.0-macos-arm64.dmg">SnipCue DMG 安装包</a>并打开镜像。</li><li>将 <strong>SnipCue.app</strong> 拖到镜像中的“应用程序”，等待复制完成后弹出镜像，再从“应用程序”打开。它会驻留在屏幕顶部的菜单栏。</li><li>按首次启动指引完成权限设置。</li></ol><div class="guide-callout"><strong>首次打开被 macOS 拦截？</strong><p>本版使用 Apple Development 证书签名，尚未经过 Apple 公证。尝试打开后，前往“系统设置 → 隐私与安全性”，找到 SnipCue 的提示，选择“仍要打开”，再确认打开。仅从本页链接到的 GitHub 发布页下载。操作细节见 <a href="https://support.apple.com/zh-cn/102445">Apple 官方说明</a>。</p></div><p class="guide-subnote">适用设备：Apple 芯片 Mac，macOS 15 或更新版本。目前没有 Intel 版。</p></section>
+        <section id="permissions" class="guide-section"><h2>准备权限</h2><p>首次启动会出现三步指引。请按提示开启以下两项权限。</p><div class="permission-row"><strong>屏幕录制</strong><span>允许 SnipCue 读取准备截取的屏幕内容。</span></div><div class="permission-row"><strong>辅助功能</strong><span>用于全局截图快捷键和自动滚动。</span></div><p>回到应用后，授权状态会自动更新。若系统要求重新打开应用，按系统提示操作。暂未授予辅助功能权限时，仍可通过菜单栏启动截图。</p></section>
         <section id="capture" class="guide-section"><h2>开始截图</h2><p>按 <kbd>⇧⌘5</kbd>，或在菜单栏选择“截图”。拖动框选，点按高亮窗口即可选中整个窗口。按 <kbd>⌘A</kbd> 选取当前屏幕。拖动边缘可调整选框。</p><p>在“设置 → 通用”更改或关闭全局快捷键。打开“关于与帮助”，可以切换四个图文示例。SnipCue 默认不接管 ⇧⌘3 和 ⇧⌘4。</p></section>
-        <section id="pin" class="guide-section"><h2>贴图</h2><p>在选区中按 <kbd>P</kbd> 或点图钉，可以把标注和打码后的图片置顶。正在输入文字时，先按 <kbd>Esc</kbd> 结束编辑。贴图不会自动保存，也不会覆盖剪贴板。</p><p>可同时贴多张。拖动贴图、滚轮缩放，右键可复制或还原大小。双击关闭，或点选贴图后按 <kbd>Esc</kbd>。退出后贴图不会保留。</p></section>
-        <section id="scroll" class="guide-section"><h2>滚动截屏</h2><ol><li>按 <kbd>⇧⌘5</kbd>，框住要保留的区域。</li><li>按 <kbd>L</kbd>，然后在原应用中上下或左右滚动。第一次可靠的位移决定本次滚动方向。</li><li>观察长图预览。按 <kbd>⌘Return</kbd> 完成，或按 <kbd>⌘E</kbd> 进入长图编辑，继续批注或按 <kbd>O</kbd> 提取文字。</li></ol><p>滚动截屏会保持你最初选框的宽度和位置。页面内容无法可靠定位时，SnipCue 会提示你，不会猜测并拼接未知内容。复杂页面可能无法得到完整长图。</p></section>
+        <section id="pin" class="guide-section"><h2>贴图</h2><p>在选区中按 <kbd>P</kbd> 或点图钉，可以把标注和打码后的图片置顶。正在输入文字时，先按 <kbd>Esc</kbd> 结束编辑。贴图不会自动保存，也不会覆盖剪贴板。</p><p>默认按 <kbd>P</kbd> 将贴图排在屏幕一角，按 <kbd>⇧P</kbd> 保留原位。滚轮浏览已停靠的贴图，选中后用滚轮缩放。拖动顶部六点手柄移位，拖动边框或四角缩放。点顶部图钉可切换停靠状态。</p><p>用左键把图片拖到其他应用，接收后贴图关闭。用右键拖出则保留贴图。双击或选中后按 <kbd>Esc</kbd> 关闭。退出 SnipCue 会关闭全部贴图。</p></section>
+        <section id="scroll" class="guide-section">
+          <h2>滚动截屏</h2>
+          <ol>
+            <li>按 <kbd>⇧⌘5</kbd> 框住内容，让选区中心落在要滚动的正文里。</li>
+            <li>按 <kbd>⇧L</kbd> 自动向下滚动。移动鼠标可以操作工具栏，再按 <kbd>⇧L</kbd> 暂停或继续。想自己上下或左右滚动，直接按 <kbd>L</kbd> 开始。</li>
+            <li>自动滚动时，预览跟随新内容。暂停后可以查看整张长图。按 <kbd>⌘Return</kbd> 完成，或按 <kbd>⌘E</kbd> 编辑长图，继续批注或按 <kbd>O</kbd> 提取文字。</li>
+          </ol>
+          <p>使用滚轮、触控板滚动或拖动内容时，自动滚动会暂停。切换应用、移动目标窗口或页面停住时，也会保留已有预览。部分应用不响应自动滚动，可直接手动继续。</p>
+          <p>横向长图请手动滚动。选区包含多个独立滚动区域、重复内容或大块留白时，可能难以定位。可以稍微回滚，或重新框选单个内容区域。</p>
+        </section>
         <section id="finish" class="guide-section"><h2>批注与提取文字</h2><p>用矩形、椭圆、箭头、画笔、文字和马赛克标注图片。按 <kbd>O</kbd> 在本机识别选区原图，识别成功后文本自动复制，编辑结果也同步到剪贴板。识别读取批注前的原始像素，不能把马赛克当作文字脱敏。</p><div class="shortcut-list"><div><span>完成截图</span><kbd>⌘Return</kbd></div><div><span>另存为</span><kbd>⌘S</kbd></div><div><span>退出当前工具／取消</span><kbd>Esc</kbd></div></div><p>编辑时第一次按 <kbd>Esc</kbd> 退出当前工具，再按一次取消截图。默认完成方式为复制并保存 PNG。图片保存在 <code>~/Pictures/ScreenShots/SnipCue/YYYY-MM-DD/</code>；可在设置中修改位置、格式和完成方式。</p></section>
         <section id="record" class="guide-section"><h2>区域录制</h2>
           <ol><li>框选后按 <kbd>R</kbd>。确认范围和声音来源，点“开始录制”。录制的是实时画面，截图批注不会叠在视频上。</li>
@@ -37,7 +46,7 @@
           <p>结果中的时间可点按回看，也可以复制整份分析。如连接或媒体读取失败，可保存原视频，稍后重试。</p></section>
         <section id="agent" class="guide-section"><h2>让 Agent 使用 SnipCue</h2><p>在支持 MCP 的客户端中，使用应用内的可执行文件 <code>/Applications/SnipCue.app/Contents/MacOS/SnipCue</code>，第一个参数为 <code>mcp</code>。默认支持查询状态、本地图片 OCR 和打开截图编辑器。</p><p>仅给可信客户端授权。追加 <code>--allow-app</code> 和目标应用的 Bundle ID，可截取该应用的窗口并录制无声 MP4。若需要 Agent 操作界面，可改用 <code>--allow-control</code> 和该应用的 Bundle ID，另需辅助功能权限。支持程度取决于目标窗口提供的原生控件。安装应用不会自动配置 Agent。</p></section>
         <section id="questions" class="guide-section"><h2>常见问题</h2><details><summary>截图快捷键和 macOS 原生截图同时出现？</summary><p>检查 SnipCue 的辅助功能权限是否已启用。授权后回到应用，状态会自动更新；必要时按系统提示重新打开应用。</p></details><details><summary>找不到刚保存的图片？</summary><p>在 SnipCue 设置中打开今日文件夹。默认会按本地日期放进 <code>~/Pictures/ScreenShots/SnipCue/</code> 的子文件夹。也请检查设置中的“完成后”动作是否包含保存。</p></details><details><summary>为什么滚动截屏没有继续增长？</summary><p>可能已回到捕获过的区域，或当前画面缺少可靠的位置线索。请留意屏幕提示，并尝试在内容稳定后继续滚动。</p></details><details><summary>哪些功能需要联网？</summary><p>截图、长图拼接、系统文字识别与本地录制无需配置模型。查询模型列表或分析录制时，所选服务可能需要登录和联网。</p></details></section>
-        <div class="guide-end"><h2>开始使用</h2><a class="button button-primary" href="https://github.com/IndenScale/SnipCue/releases/download/v0.7.0/SnipCue-0.7.0-macos-arm64.dmg">下载 SnipCue 0.7.0 <span aria-hidden="true">↓</span></a></div>
+        <div class="guide-end"><h2>开始使用</h2><a class="button button-primary" href="https://github.com/IndenScale/SnipCue/releases/download/v0.9.0/SnipCue-0.9.0-macos-arm64.dmg">下载 SnipCue 0.9.0 <span aria-hidden="true">↓</span></a></div>
       </div>
     </div>
   </main>

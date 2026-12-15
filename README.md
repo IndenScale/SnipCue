@@ -6,9 +6,9 @@
 
 SnipCue 是一款 Mac 菜单栏截图和录屏工具。把灵感贴在画布旁，录下说不清的交互细节，也可以让 Agent 操作指定的应用，录一段 Demo。
 
-[下载 0.7.0 公开预览版](https://github.com/IndenScale/SnipCue/releases/download/v0.7.0/SnipCue-0.7.0-macos-arm64.dmg) · [发布说明](https://github.com/IndenScale/SnipCue/releases/tag/v0.7.0) · [官网](https://indenscale.github.io/SnipCue/) · [使用指南](https://indenscale.github.io/SnipCue/guide.html)
+[下载 0.9.0 公开预览版](https://github.com/IndenScale/SnipCue/releases/download/v0.9.0/SnipCue-0.9.0-macos-arm64.dmg) · [发布说明](https://github.com/IndenScale/SnipCue/releases/tag/v0.9.0) · [官网](https://indenscale.github.io/SnipCue/) · [使用指南](https://indenscale.github.io/SnipCue/guide.html)
 
-适用于 **Apple 芯片 Mac，macOS 15 或更新版本**。安装包沿用 SnipCue 本地签名，尚未经过 Apple 公证。安装步骤与 SHA-256 见[版本说明](RELEASE_NOTES.md)。
+适用于 **Apple 芯片 Mac，macOS 15 或更新版本**。安装包使用 Apple Development 证书签名，尚未经过 Apple 公证。安装步骤与 SHA-256 见[版本说明](RELEASE_NOTES.md)。
 
 ## 从一个选区开始
 
@@ -16,9 +16,10 @@ SnipCue 是一款 Mac 菜单栏截图和录屏工具。把灵感贴在画布旁�
 
 | 按键 | 操作 |
 | --- | --- |
-| **P** | 把带标注和马赛克的选区贴在屏幕上。拖动移位，滚轮缩放，双击关闭。贴图保留原剪贴板内容。 |
+| **P** | 把带标注和马赛克的选区贴在屏幕上。按 ⇧P 原位贴图。拖动边框缩放，双击关闭。贴图保留原剪贴板内容。 |
 | **O** | 用本机 Vision 提取文字，识别成功后复制到剪贴板。OCR 读取原图，请单独检查敏感文字。 |
-| **L** | 上下或左右滚动截长图，按 ⌘E 继续标注。 |
+| **⇧L** | 自动向下滚动截长图，再按一次暂停或继续。滚轮或触控板可随时接手。 |
+| **L** | 手动上下或左右滚动截长图，按 ⌘E 继续标注。 |
 | **R** | 录下选区里的操作。结束后预览、复制视频文件或另存为 MP4。 |
 
 ## 让 Agent 接手
