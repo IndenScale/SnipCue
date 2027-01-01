@@ -1,2 +1,11 @@
 *.zip
 .DS_Store
+/build/
+/rust/target/
+/film/
+*.dmg
+*.p12
+*.p8
+*.mobileprovision
+.env
+.env.*
