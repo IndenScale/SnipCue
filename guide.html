@@ -19,14 +19,14 @@
       <div class="guide-content">
         <section id="install" class="guide-section"><h2>下载与安装</h2><p>适用于 <a href="https://github.com/IndenScale/SnipCue/releases/tag/v0.10.0">0.10.0 公开预览版</a>。已安装可直接前往<a href="#permissions">准备权限</a>。</p><ol><li>下载 <a href="https://github.com/IndenScale/SnipCue/releases/download/v0.10.0/SnipCue-0.10.0-macos-arm64.dmg">SnipCue DMG 安装包</a>并打开镜像。</li><li>升级前先退出旧版并断开 SnipCue 的 MCP 连接。将 <strong>SnipCue.app</strong> 拖到镜像中的“应用程序”，等待复制完成后弹出镜像，再从“应用程序”打开。它会驻留在屏幕顶部的菜单栏。</li><li>按首次启动指引完成权限设置。</li></ol><div class="guide-callout"><strong>首次打开被 macOS 拦截？</strong><p>本版使用 Apple Development 证书签名，尚未经过 Apple 公证。尝试打开后，前往“系统设置 → 隐私与安全性”，找到 SnipCue 的提示，选择“仍要打开”，再确认打开。仅从本页链接到的 GitHub 发布页下载。操作细节见 <a href="https://support.apple.com/zh-cn/102445">Apple 官方说明</a>。</p></div><p class="guide-subnote">适用设备：Apple 芯片 Mac，macOS 15 或更新版本。目前没有 Intel 版。</p></section>
         <section id="permissions" class="guide-section"><h2>准备权限</h2><p>首次启动会出现三步指引。请按提示开启以下两项权限。</p><div class="permission-row"><strong>屏幕录制</strong><span>允许 SnipCue 读取准备截取的屏幕内容。</span></div><div class="permission-row"><strong>辅助功能</strong><span>用于全局截图快捷键、自动滚动和 Chrome 图片识别。</span></div><p>回到应用后，授权状态会自动更新。若系统要求重新打开应用，按系统提示操作。暂未授予辅助功能权限时，仍可通过菜单栏启动截图。</p></section>
-        <section id="capture" class="guide-section"><h2>开始截图</h2><p>按 <kbd>⇧⌘5</kbd>，或在菜单栏选择“截图”。拖动框选，点按高亮窗口即可选中整个窗口。按 <kbd>⌘A</kbd> 选取当前屏幕。拖动边缘可调整选框。</p><p>在“设置 → 通用”更改或关闭全局快捷键。打开“关于与帮助”，可以切换四个图文示例。SnipCue 默认不接管 ⇧⌘3 和 ⇧⌘4。</p></section>
+        <section id="capture" class="guide-section"><h2>开始截图</h2><p>按 <kbd>⇧⌘5</kbd>，或在菜单栏选择“截图”。拖动框选，点按高亮窗口即可选中整个窗口。按 <kbd>⌘A</kbd> 选取当前屏幕。拖动边缘可调整选框。</p><p>在“设置 → 通用”可以为同一截图操作设置多组快捷键。单独使用 Shift 时，可以分别绑定左 Shift 和右 Shift。打开“关于与帮助”，可以切换四个图文示例。SnipCue 默认不接管 ⇧⌘3 和 ⇧⌘4。</p></section>
         <section id="pin" class="guide-section"><h2>贴图</h2><p>在选区中按 <kbd>P</kbd> 或点图钉，可以把标注和打码后的图片置顶。正在输入文字时，先按 <kbd>Esc</kbd> 结束编辑。贴图不会自动保存，也不会覆盖剪贴板。</p><p>默认按 <kbd>P</kbd> 将贴图排在屏幕一角，按 <kbd>⇧P</kbd> 保留原位。滚轮浏览已停靠的贴图，选中后用滚轮缩放。拖动顶部六点手柄移位，拖动边框或四角缩放。点顶部图钉可切换停靠状态。</p><p>用左键把图片拖到其他应用，接收后贴图关闭。用右键拖出则保留贴图。双击或选中后按 <kbd>Esc</kbd> 关闭。退出 SnipCue 会关闭全部贴图。</p></section>
         <section id="scroll" class="guide-section">
           <h2>滚动截屏</h2>
           <ol>
             <li>按 <kbd>⇧⌘5</kbd> 框住内容，让选区中心落在要滚动的正文里。</li>
             <li>按 <kbd>⇧L</kbd> 自动滚动。移动鼠标可以操作工具栏，再按 <kbd>⇧L</kbd> 暂停或继续。想自己上下或左右滚动，直接按 <kbd>L</kbd> 开始。</li>
-            <li>自动滚动时，预览跟随新内容。暂停后可以查看整张长图。按 <kbd>⌘Return</kbd> 完成，或按 <kbd>⌘E</kbd> 编辑长图，继续批注或按 <kbd>O</kbd> 提取文字。</li>
+            <li>自动滚动时，预览跟随新内容。暂停后可以查看整张长图。按 <kbd>Return</kbd> 完成。按 <kbd>⇧Return</kbd> 分页复制，同时保存完整长图。也可以按 <kbd>⌘E</kbd> 编辑长图，继续批注或按 <kbd>O</kbd> 提取文字。</li>
           </ol>
           <p>使用滚轮、触控板滚动或拖动内容时，自动滚动会暂停。切换应用、移动目标窗口或页面停住时，也会保留已有预览。部分应用不响应自动滚动，可直接手动继续。</p>
           <p><strong>Chrome 中的 X 图片组</strong>：将选区中心对准帖子中的图片，按 L 自动联网读取整组原图。核对张数，按 Return 完成，保留原始像素尺寸并保存为 PNG。原图获取失败时保留选区，可按 L 重试。</p><p>其他页面截取并排图片时，框住整排并逐张翻页，等待画面稳定。选区包含多个独立滚动区域、重复内容或大块留白时，可能难以定位。可以稍微回滚，或重新框选单个内容区域。</p>
